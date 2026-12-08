@@ -243,8 +243,7 @@ function cleanTemplate(source) {
 }
 
 function helmetToHead(helmet) {
-  return [helmet?.base?.toString?.() || "", helmet?.title?.toString?.() || "", helmet?.meta?.toString?.() || "", helmet?.link?.toString?.() || "", helmet?.style?.toString?.() || "", helmet?.script?.toString?.() || "", helmet?.noscript?.toString?.() || ""].filter(Boolean).join("
-");
+  return [helmet?.base?.toString?.() || "", helmet?.title?.toString?.() || "", helmet?.meta?.toString?.() || "", helmet?.link?.toString?.() || "", helmet?.style?.toString?.() || "", helmet?.script?.toString?.() || "", helmet?.noscript?.toString?.() || ""].filter(Boolean).join("\n");
 }
 
 function addImageDimensions(page) {
