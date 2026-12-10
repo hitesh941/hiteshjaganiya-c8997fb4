@@ -15,6 +15,20 @@ export interface BlogPostMeta {
 }
 
 export const blogPosts: BlogPostMeta[] = [
+  {
+    slug: "meta-ads-school-admissions-cbse",
+    title: "Meta Ads for School Admissions: What Works for CBSE Schools",
+    description: "How CBSE schools can use Facebook and Instagram ads for admissions: parent targeting, campaign timing, campus visits, lead forms vs WhatsApp, follow-up and measuring confirmed admissions.",
+    excerpt: "A practical guide to Meta Ads for CBSE school admissions, covering parent audiences, admission-season timing, campus visit offers, lead quality, follow-up and cost per admission.",
+    cover: "/meta-ads-school-admissions-cbse.svg",
+    coverAlt: "Meta Ads for school admissions — a practical Facebook and Instagram campaign guide for CBSE schools",
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    readingTime: "8 min read",
+    category: "Education Marketing",
+    keywords: ["meta ads for school admissions", "facebook ads for schools", "school admission marketing", "CBSE school marketing", "instagram ads for schools India", "school admission leads"],
+  },
+
   { 
     slug: "google-ads-account-structure-small-business",
     title: "Google Ads Account Structure for a Small Business: How to Set Up Campaigns and Ad Groups",
