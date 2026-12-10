@@ -39,9 +39,16 @@ const routes = [
   "/blog/digital-marketing-interior-designers-architects-ahmedabad",
   "/blog/google-ads-not-getting-impressions",
   "/blog/google-ads-account-structure-small-business",
+  "/blog/meta-ads-school-admissions-cbse",
 ];
 
 const seoOverrides = {
+  "/blog/meta-ads-school-admissions-cbse": {
+    title: "Meta Ads for School Admissions: What Works for CBSE Schools",
+    description: "How CBSE schools can use Facebook and Instagram ads for admissions: parent targeting, campaign timing, campus visits, lead forms vs WhatsApp, follow-up and measuring confirmed admissions.",
+    h1: "Meta Ads for School Admissions: What Works for CBSE Schools",
+    alt: "Meta Ads for school admissions — a practical Facebook and Instagram campaign guide for CBSE schools",
+  },
   "/blog/google-ads-account-structure-small-business": {
     title: "Google Ads Account Structure for a Small Business: How to Set Up Campaigns and Ad Groups",
     description: "Learn how to structure a Google Ads account for a small business, from campaign count and ad groups to targeting, budgets, conversion tracking and common setup mistakes.",
