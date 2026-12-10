@@ -22,7 +22,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt: "A practical guide to Meta Ads for CBSE school admissions, covering parent audiences, admission-season timing, campus visit offers, lead quality, follow-up and cost per admission.",
     cover: "/meta-ads-school-admissions-cbse.svg",
     coverAlt: "Meta Ads for school admissions — a practical Facebook and Instagram campaign guide for CBSE schools",
-    datePublished: "2026-12-10",
+    datePublished: "2026-11-28",
     dateModified: "2026-12-10",
     readingTime: "8 min read",
     category: "Education Marketing",
