@@ -37,6 +37,7 @@ import GoogleBusinessProfilePhotosPostsRanking from "./pages/blog/GoogleBusiness
 import DigitalMarketingInteriorDesignersAhmedabad from "./pages/blog/DigitalMarketingInteriorDesignersAhmedabad";
 import GoogleAdsNotGettingImpressions from "./pages/blog/GoogleAdsNotGettingImpressions";
 import GoogleAdsAccountStructureSmallBusiness from "./pages/blog/GoogleAdsAccountStructureSmallBusiness";
+import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbse";
 import NotFound from "./pages/NotFound";
 
 const SITE_URL = "https://www.hiteshjaganiya.com";
@@ -123,6 +124,7 @@ const App = () => (
           <Route path="/blog/digital-marketing-interior-designers-architects-ahmedabad" element={<DigitalMarketingInteriorDesignersAhmedabad />} />
           <Route path="/blog/google-ads-not-getting-impressions" element={<GoogleAdsNotGettingImpressions />} />
           <Route path="/blog/google-ads-account-structure-small-business" element={<GoogleAdsAccountStructureSmallBusiness />} />
+          <Route path="/blog/meta-ads-school-admissions-cbse" element={<MetaAdsSchoolAdmissionsCbse />} />
           <Route path="/blog/instagram-marketing-ahmedabad" element={<InstagramMarketingAhmedabad />} />
           <Route path="/blog/get-mentioned-chatgpt-ai-search" element={<GetMentionedChatGPTAiSearch />} />
           <Route path="/blog/chatgpt-ads-india-spend-money" element={<ChatgptAdsIndia />} />
