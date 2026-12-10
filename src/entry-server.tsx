@@ -32,6 +32,7 @@ import GoogleBusinessProfilePhotosPostsRanking from "./pages/blog/GoogleBusiness
 import DigitalMarketingInteriorDesignersAhmedabad from "./pages/blog/DigitalMarketingInteriorDesignersAhmedabad";
 import GoogleAdsNotGettingImpressions from "./pages/blog/GoogleAdsNotGettingImpressions";
 import GoogleAdsAccountStructureSmallBusiness from "./pages/blog/GoogleAdsAccountStructureSmallBusiness";
+import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbse";
 import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
@@ -70,6 +71,7 @@ const routes: Record<string, React.ComponentType> = {
   "/blog/digital-marketing-interior-designers-architects-ahmedabad": DigitalMarketingInteriorDesignersAhmedabad,
   "/blog/google-ads-not-getting-impressions": GoogleAdsNotGettingImpressions,
   "/blog/google-ads-account-structure-small-business": GoogleAdsAccountStructureSmallBusiness,
+  "/blog/meta-ads-school-admissions-cbse": MetaAdsSchoolAdmissionsCbse,
 };
 
 export function render(url: string) {
