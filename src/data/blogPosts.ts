@@ -16,6 +16,19 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: "website-redesign-seo-checklist",
+    title: "Redesigning Your Website? An SEO Checklist Before You Launch",
+    description: "A practical website redesign SEO checklist for small businesses: what to record before you start, how to handle URLs and 301 redirects, what to test before launch, and what to watch after.",
+    excerpt: "Planning a website redesign? Protect your Google traffic with this practical checklist covering Search Console baselines, URL changes, 301 redirects, content, technical checks and post-launch monitoring.",
+    cover: "/website-redesign-seo-checklist.svg",
+    coverAlt: "Website redesign SEO checklist before launch — protect rankings, URLs, redirects and organic traffic",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    readingTime: "9 min read",
+    category: "Technical SEO",
+    keywords: ["website redesign SEO checklist", "how to redesign a website without losing SEO", "does a website redesign affect SEO", "website migration SEO checklist", "301 redirects after website redesign", "SEO checklist before launching a new website"],
+  },
+  {
     slug: "meta-ads-school-admissions-cbse",
     title: "Meta Ads for School Admissions: What Works for CBSE Schools",
     description: "How CBSE schools can use Facebook and Instagram ads for admissions: parent targeting, campaign timing, campus visits, lead forms vs WhatsApp, follow-up and measuring confirmed admissions.",
