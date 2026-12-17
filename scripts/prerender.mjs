@@ -63,10 +63,10 @@ const seoOverrides = {
     alt: "Google Ads account structure showing account, campaign, ad group, ads and keywords",
   },
   "/blog/google-ads-not-getting-impressions": {
-    title: "Google Ads Not Getting Impressions: 9 Reasons and Fixes",
-    description: "Your Google Ads campaign is live but not showing? Here are 9 common reasons for zero or low impressions, how to check each in your account, and what to change.",
+    title: "Google Ads Approved but Not Getting Impressions? 9 Fixes",
+    description: "Ads approved but not showing? Check status, billing, budget, bids, keywords and targeting in this order to find what's blocking your Google Ads impressions.",
     h1: "Google Ads Not Getting Impressions: 9 Reasons and Fixes",
-    alt: "Google Ads not getting impressions — nine reasons and troubleshooting fixes",
+    alt: "Checklist for Google Ads campaigns that are approved but not getting impressions",
   },
 
   "/blog/digital-marketing-interior-designers-architects-ahmedabad": {
