@@ -98,5 +98,27 @@
   "https://www.hiteshjaganiya.com/blog/chatgpt-ads-india-spend-money": {
     "seeded": true,
     "platforms": {}
+  },
+  "https://www.hiteshjaganiya.com/blog/google-ads-dentists-ahmedabad": {
+    "platforms": {
+      "tumblr": "skipped",
+      "pinterest": "skipped"
+    },
+    "title": "Google Ads for Dentists in Ahmedabad: Treatments, Keywords and Budget"
+  },
+  "https://www.hiteshjaganiya.com/blog/digital-marketing-interior-designers-architects-ahmedabad": {
+    "platforms": {
+      "tumblr": "skipped",
+      "pinterest": "skipped"
+    },
+    "title": "Digital Marketing for Interior Designers and Architects in Ahmedabad"
+  },
+  "https://www.hiteshjaganiya.com/blog/google-ads-not-getting-impressions": {
+    "platforms": {
+      "blogger": "https://hitesh941blogs.blogspot.com/2026/12/google-ads-approved-but-not-getting.html",
+      "tumblr": "skipped",
+      "pinterest": "skipped"
+    },
+    "title": "Google Ads Approved but Not Getting Impressions? 9 Fixes"
   }
 }
