@@ -33,6 +33,7 @@ import DigitalMarketingInteriorDesignersAhmedabad from "./pages/blog/DigitalMark
 import GoogleAdsNotGettingImpressions from "./pages/blog/GoogleAdsNotGettingImpressions";
 import GoogleAdsAccountStructureSmallBusiness from "./pages/blog/GoogleAdsAccountStructureSmallBusiness";
 import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbse";
+import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklist";
 import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
@@ -72,6 +73,7 @@ const routes: Record<string, React.ComponentType> = {
   "/blog/google-ads-not-getting-impressions": GoogleAdsNotGettingImpressions,
   "/blog/google-ads-account-structure-small-business": GoogleAdsAccountStructureSmallBusiness,
   "/blog/meta-ads-school-admissions-cbse": MetaAdsSchoolAdmissionsCbse,
+  "/blog/website-redesign-seo-checklist": WebsiteRedesignSeoChecklist,
 };
 
 export function render(url: string) {
