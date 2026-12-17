@@ -141,7 +141,7 @@ const GoogleAdsCostAhmedabad = () => (
                     <p>Cost follows competition, not city size. Budget based on your category and search intent, not on an assumption that a non-metro city will be gentler on your wallet.</p>
                   </section>
 
-                  <section id="cpc" aria-labelledby="cpc-heading">
+                  <p>If your campaign is approved but not appearing at all, use this troubleshooting guide to diagnose <Link to="/blog/google-ads-not-getting-impressions" className="font-semibold text-primary hover:underline">Google Ads not getting impressions</Link> before increasing your budget.</p><section id="cpc" aria-labelledby="cpc-heading">
                     <h2 id="cpc-heading" className="text-3xl font-bold text-foreground tracking-tight">Google Ads Cost Per Click by Ahmedabad Industry</h2>
                     <p>These are indicative planning bands based on the author's account experience, not live auction data or fixed quotes. Your actual CPC depends on keywords, Quality Score and current competitors.</p>
                     <div className="my-6 overflow-hidden rounded-2xl border border-border bg-card">
