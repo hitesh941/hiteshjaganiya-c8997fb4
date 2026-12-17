@@ -40,9 +40,16 @@ const routes = [
   "/blog/google-ads-not-getting-impressions",
   "/blog/google-ads-account-structure-small-business",
   "/blog/meta-ads-school-admissions-cbse",
+  "/blog/website-redesign-seo-checklist",
 ];
 
 const seoOverrides = {
+  "/blog/website-redesign-seo-checklist": {
+    title: "Redesigning Your Website? An SEO Checklist Before You Launch",
+    description: "A practical website redesign SEO checklist for small businesses: what to record before you start, how to handle URLs and 301 redirects, what to test before launch, and what to watch after.",
+    h1: "Redesigning Your Website? An SEO Checklist Before You Launch",
+    alt: "Website redesign SEO checklist before launch — protect rankings, URLs, redirects and organic traffic",
+  },
   "/blog/meta-ads-school-admissions-cbse": {
     title: "Meta Ads for School Admissions: What Works for CBSE Schools",
     description: "How CBSE schools can use Facebook and Instagram ads for admissions: parent targeting, campaign timing, campus visits, lead forms vs WhatsApp, follow-up and measuring confirmed admissions.",
