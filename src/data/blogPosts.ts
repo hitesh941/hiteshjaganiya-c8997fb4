@@ -58,16 +58,16 @@ export const blogPosts: BlogPostMeta[] = [
 
   {
     slug: "google-ads-not-getting-impressions",
-    title: "Google Ads Not Getting Impressions: 9 Reasons and Fixes",
-    description: "Your Google Ads campaign is live but not showing? Here are 9 common reasons for zero or low impressions, how to check each in your account, and what to change.",
-    excerpt: "Campaign approved but showing zero impressions? Work through nine practical checks covering eligibility, policy, billing, budget, bids, Ad Rank, targeting and keywords.",
+    title: "Google Ads Approved but Not Getting Impressions? 9 Fixes",
+    description: "Ads approved but not showing? Check status, billing, budget, bids, keywords and targeting in this order to find what's blocking your Google Ads impressions.",
+    excerpt: "Approved but seeing zero impressions? Follow nine practical checks for campaign eligibility, policy, billing, advertiser verification, budget, bids, Ad Rank, targeting and keywords.",
     cover: "/google-ads-not-getting-impressions.svg",
-    coverAlt: "Google Ads not getting impressions — nine reasons and troubleshooting fixes",
+    coverAlt: "Checklist for Google Ads campaigns that are approved but not getting impressions",
     datePublished: "2026-11-02",
-    dateModified: "2026-11-02",
-    readingTime: "8 min read",
+    dateModified: "2026-12-17",
+    readingTime: "9 min read",
     category: "Google Ads",
-    keywords: ["google ads not getting impressions", "google ads no impressions", "why are my google ads not showing", "google ads not showing impressions", "google ads low impressions"],
+    keywords: ["google ads not getting impressions", "google ads approved but no impressions", "why is my google ad not getting any impressions", "google ads no impressions", "google ads bid strategy learning no impressions"],
   },
 
   {
