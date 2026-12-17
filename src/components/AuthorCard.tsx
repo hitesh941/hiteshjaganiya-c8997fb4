@@ -28,7 +28,7 @@ const AuthorCard = () => {
               About Hitesh
             </Link>
             <a
-              href="https://www.linkedin.com/in/hit1991/"
+              href="https://www.linkedin.com/in/hiteshjaganiya/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
