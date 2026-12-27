@@ -12,6 +12,7 @@ const routes = [
   "/blog",
   "/thank-you",
   "/digital-card",
+  "/seo-ai-checklist",
   "/blog/top-8-digital-marketing-agencies-in-ahmedabad",
   "/blog/digital-marketing-packages-in-ahmedabad",
   "/blog/google-ads-vs-meta-ads-ahmedabad",
