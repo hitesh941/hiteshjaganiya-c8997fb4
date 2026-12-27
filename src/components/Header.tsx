@@ -1,4 +1,4 @@
-import { Menu, X } from "lucide-react";
+import { Menu, X, ChevronDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
@@ -33,6 +33,16 @@ const Header = () => {
                 {item.label}
               </Link>
             ))}
+            <div className="relative group">
+              <button type="button" className="inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200" aria-haspopup="true">
+                Resources <ChevronDown className="h-4 w-4" />
+              </button>
+              <div className="invisible absolute left-0 top-full z-50 min-w-56 translate-y-2 rounded-xl border border-border bg-background p-2 opacity-0 shadow-lg transition-all duration-150 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                <Link to="/seo-ai-checklist" className="block rounded-lg px-4 py-3 text-sm font-medium text-foreground hover:bg-muted transition-colors">
+                  SEO + AI Checklist
+                </Link>
+              </div>
+            </div>
           </nav>
 
           <div className="hidden md:block">
@@ -59,6 +69,12 @@ const Header = () => {
                   {item.label}
                 </Link>
               ))}
+              <div className="space-y-2">
+                <p className="text-base font-semibold text-foreground">Resources</p>
+                <Link to="/seo-ai-checklist" className="block pl-4 text-base font-medium text-muted-foreground hover:text-foreground transition-colors duration-200" onClick={() => setMobileMenuOpen(false)}>
+                  SEO + AI Checklist
+                </Link>
+              </div>
               <Button asChild className="mt-2" size="lg">
                 <a href="tel:9998311492" onClick={() => setMobileMenuOpen(false)}>Book a Call</a>
               </Button>
