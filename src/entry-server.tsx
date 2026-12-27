@@ -3,6 +3,7 @@ import { renderToString } from "react-dom/server";
 import { HelmetProvider } from "react-helmet-async";
 import { StaticRouter } from "react-router-dom/server";
 import Index from "./pages/Index";
+import SeoAiChecklist from "./pages/SeoAiChecklist";
 import Top8AgenciesAhmedabad from "./pages/blog/Top8AgenciesAhmedabad";
 import DigitalMarketingPackagesAhmedabad from "./pages/blog/DigitalMarketingPackagesAhmedabad";
 import GoogleAdsVsMetaAdsAhmedabadBudgetFix from "./pages/blog/GoogleAdsVsMetaAdsAhmedabadBudgetFix";
@@ -43,6 +44,7 @@ const routes: Record<string, React.ComponentType> = {
   "/blog": Blog,
   "/thank-you": ThankYou,
   "/digital-card": DigitalCard,
+  "/seo-ai-checklist": SeoAiChecklist,
   "/blog/top-8-digital-marketing-agencies-in-ahmedabad": Top8AgenciesAhmedabad,
   "/blog/digital-marketing-packages-in-ahmedabad": DigitalMarketingPackagesAhmedabad,
   "/blog/google-ads-vs-meta-ads-ahmedabad": GoogleAdsVsMetaAdsAhmedabadBudgetFix,
