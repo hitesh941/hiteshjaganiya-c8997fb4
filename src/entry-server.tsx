@@ -35,6 +35,7 @@ import GoogleAdsNotGettingImpressions from "./pages/blog/GoogleAdsNotGettingImpr
 import GoogleAdsAccountStructureSmallBusiness from "./pages/blog/GoogleAdsAccountStructureSmallBusiness";
 import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbse";
 import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklist";
+import KeywordResearchLocalBusinessFreeTools from "./pages/blog/KeywordResearchLocalBusinessFreeTools";
 import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
@@ -76,6 +77,7 @@ const routes: Record<string, React.ComponentType> = {
   "/blog/google-ads-account-structure-small-business": GoogleAdsAccountStructureSmallBusiness,
   "/blog/meta-ads-school-admissions-cbse": MetaAdsSchoolAdmissionsCbse,
   "/blog/website-redesign-seo-checklist": WebsiteRedesignSeoChecklist,
+  "/blog/keyword-research-local-business-free-tools": KeywordResearchLocalBusinessFreeTools,
 };
 
 export function render(url: string) {
