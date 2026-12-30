@@ -42,6 +42,7 @@ const routes = [
   "/blog/google-ads-account-structure-small-business",
   "/blog/meta-ads-school-admissions-cbse",
   "/blog/website-redesign-seo-checklist",
+  "/blog/keyword-research-local-business-free-tools",
 ];
 
 const seoOverrides = {
