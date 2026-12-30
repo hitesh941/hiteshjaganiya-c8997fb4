@@ -16,6 +16,20 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: "keyword-research-local-business-free-tools",
+    title: "How to Do Keyword Research for a Local Business Without Paid Tools",
+    description: "A practical guide to free keyword research for local businesses using Google Search Console, Google Business Profile, Autocomplete, Keyword Planner and customer questions.",
+    excerpt: "A practical, step-by-step guide to finding local business keywords for free using Google's own tools and the language your customers use.",
+    cover: "/keyword-research-local-business-free-tools.svg",
+    coverAlt: "Free keyword research workflow for local businesses using Google Search Console, Business Profile and Keyword Planner",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    readingTime: "8 min read",
+    category: "Local SEO",
+    keywords: ["keyword research for local business", "free keyword research tools", "how to find keywords for my business", "local keyword research", "keyword research using Google Search Console", "Google Keyword Planner free"],
+  },
+
+  {
     slug: "website-redesign-seo-checklist",
     title: "Redesigning Your Website? An SEO Checklist Before You Launch",
     description: "A practical website redesign SEO checklist for small businesses: what to record before you start, how to handle URLs and 301 redirects, what to test before launch, and what to watch after.",
