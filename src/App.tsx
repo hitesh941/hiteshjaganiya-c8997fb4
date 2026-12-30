@@ -40,6 +40,7 @@ import GoogleAdsNotGettingImpressions from "./pages/blog/GoogleAdsNotGettingImpr
 import GoogleAdsAccountStructureSmallBusiness from "./pages/blog/GoogleAdsAccountStructureSmallBusiness";
 import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbse";
 import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklist";
+import KeywordResearchLocalBusinessFreeTools from "./pages/blog/KeywordResearchLocalBusinessFreeTools";
 import NotFound from "./pages/NotFound";
 
 const SITE_URL = "https://www.hiteshjaganiya.com";
@@ -131,6 +132,7 @@ const App = () => (
           <Route path="/blog/google-ads-account-structure-small-business" element={<GoogleAdsAccountStructureSmallBusiness />} />
           <Route path="/blog/meta-ads-school-admissions-cbse" element={<MetaAdsSchoolAdmissionsCbse />} />
           <Route path="/blog/website-redesign-seo-checklist" element={<WebsiteRedesignSeoChecklist />} />
+    <Route path="/blog/keyword-research-local-business-free-tools" element={<KeywordResearchLocalBusinessFreeTools />} />
           <Route path="/blog/instagram-marketing-ahmedabad" element={<InstagramMarketingAhmedabad />} />
           <Route path="/blog/get-mentioned-chatgpt-ai-search" element={<GetMentionedChatGPTAiSearch />} />
           <Route path="/blog/chatgpt-ads-india-spend-money" element={<ChatgptAdsIndia />} />
