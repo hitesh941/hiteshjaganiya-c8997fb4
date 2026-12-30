@@ -225,6 +225,7 @@ const LocalSeoChecklistAhmedabad = () => {
                 <li><Link to="/blog/seo-strategy-2027" className="text-primary font-semibold hover:underline">SEO Strategy 2027: 5 Shifts That Will Matter Most</Link></li>
               </ul></section>
             </div>
+            <div className="mt-8 rounded-2xl border border-border bg-secondary/40 p-6"><p className="mb-2 font-semibold text-foreground">Related guide</p><Link to="/blog/keyword-research-local-business-free-tools" className="font-semibold text-primary hover:underline">How to Do Keyword Research for a Local Business Without Paid Tools →</Link></div>
             <div className="mt-14"><AuthorCard /></div>
           </div>
           <BlogSidebar currentSlug={post.slug} />
