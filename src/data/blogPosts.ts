@@ -22,7 +22,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt: "How I send a client their lead count on WhatsApp at 10 AM every day, using Meta lead forms, Google Sheets and a five-step n8n workflow.",
     cover: "/daily-whatsapp-lead-report-n8n.png",
     coverAlt: "Daily WhatsApp lead report workflow: schedule, Google Sheets, count leads, prepare report, send on WhatsApp",
-    datePublished: "2026-12-31",
+    datePublished: "2026-12-12",
     dateModified: "2026-12-31",
     readingTime: "7 min read",
     category: "Marketing Automation",
