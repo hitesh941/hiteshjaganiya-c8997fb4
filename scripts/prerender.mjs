@@ -43,6 +43,7 @@ const routes = [
   "/blog/meta-ads-school-admissions-cbse",
   "/blog/website-redesign-seo-checklist",
   "/blog/keyword-research-local-business-free-tools",
+  "/blog/daily-whatsapp-lead-report-n8n",
 ];
 
 const seoOverrides = {

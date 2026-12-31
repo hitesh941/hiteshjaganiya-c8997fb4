@@ -36,6 +36,7 @@ import GoogleAdsAccountStructureSmallBusiness from "./pages/blog/GoogleAdsAccoun
 import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbse";
 import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklist";
 import KeywordResearchLocalBusinessFreeTools from "./pages/blog/KeywordResearchLocalBusinessFreeTools";
+import DailyWhatsappLeadReportN8n from "./pages/blog/DailyWhatsappLeadReportN8n";
 import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
@@ -78,6 +79,7 @@ const routes: Record<string, React.ComponentType> = {
   "/blog/meta-ads-school-admissions-cbse": MetaAdsSchoolAdmissionsCbse,
   "/blog/website-redesign-seo-checklist": WebsiteRedesignSeoChecklist,
   "/blog/keyword-research-local-business-free-tools": KeywordResearchLocalBusinessFreeTools,
+  "/blog/daily-whatsapp-lead-report-n8n": DailyWhatsappLeadReportN8n,
 };
 
 export function render(url: string) {

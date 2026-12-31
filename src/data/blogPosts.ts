@@ -16,6 +16,19 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: "daily-whatsapp-lead-report-n8n",
+    title: "Get a Daily WhatsApp Lead Report Automatically (Using n8n)",
+    description: "Get yesterday's lead count on WhatsApp every morning. The five-step n8n workflow I use, with real costs, setup tips and common errors to avoid.",
+    excerpt: "How I send a client their lead count on WhatsApp at 10 AM every day, using Meta lead forms, Google Sheets and a five-step n8n workflow.",
+    cover: "/daily-whatsapp-lead-report-n8n.png",
+    coverAlt: "Daily WhatsApp lead report workflow: schedule, Google Sheets, count leads, prepare report, send on WhatsApp",
+    datePublished: "2026-12-31",
+    dateModified: "2026-12-31",
+    readingTime: "7 min read",
+    category: "Marketing Automation",
+    keywords: ["daily WhatsApp lead report", "n8n WhatsApp automation", "Google Sheets to WhatsApp automation", "Meta lead form WhatsApp report", "automate lead report"],
+  },
+  {
     slug: "keyword-research-local-business-free-tools",
     title: "How to Do Keyword Research for a Local Business Without Paid Tools",
     description: "A practical guide to free keyword research for local businesses using Google Search Console, Google Business Profile, Autocomplete, Keyword Planner and customer questions.",
