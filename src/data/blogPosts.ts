@@ -20,7 +20,7 @@ export const blogPosts: BlogPostMeta[] = [
     title: "Get a Daily WhatsApp Lead Report Automatically (Using n8n)",
     description: "Get yesterday's lead count on WhatsApp every morning. The five-step n8n workflow I use, with real costs, setup tips and common errors to avoid.",
     excerpt: "How I send a client their lead count on WhatsApp at 10 AM every day, using Meta lead forms, Google Sheets and a five-step n8n workflow.",
-    cover: "/daily-whatsapp-lead-report-n8n.png",
+    cover: "/daily-whatsapp-lead-report-n8n.jpg",
     coverAlt: "Daily WhatsApp lead report workflow: schedule, Google Sheets, count leads, prepare report, send on WhatsApp",
     datePublished: "2026-12-12",
     dateModified: "2026-12-31",
