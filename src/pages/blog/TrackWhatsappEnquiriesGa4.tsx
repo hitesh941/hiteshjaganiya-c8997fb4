@@ -203,6 +203,7 @@ const TrackWhatsappEnquiriesGa4 = () => (
                   </div>
                   <p>For example, if 100 website clicks lead to 30 genuine conversations, your business can use that ratio to interpret campaign performance more realistically. It is still an estimate, and it can change with traffic quality, page content and the offer.</p>
                   <p>If you're new to reporting, read my guide on <Link to="/blog/how-to-read-google-analytics-search-console-without-an-agency" className="text-primary font-semibold hover:underline">how to read Google Analytics and Search Console without an agency</Link> for the key reports and numbers worth checking.</p>
+                  <p>If you also collect leads through Meta lead forms, here is how I <Link to="/blog/daily-whatsapp-lead-report-n8n" className="text-primary font-semibold hover:underline">send a daily lead report on WhatsApp using n8n</Link>.</p>
                 </section>
 
                 <section aria-labelledby="problems">
