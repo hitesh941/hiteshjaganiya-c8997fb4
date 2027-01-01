@@ -5,7 +5,7 @@ import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import ServicesSection from "@/components/ServicesSection";
 import ConsultantSeoSection from "@/components/ConsultantSeoSection";
-import ConsultantFaqSection from "@/components/ConsultantFaqSection";
+import ConsultantFaqSection, { consultantFaqs } from "@/components/ConsultantFaqSection";
 import ResultsSection from "@/components/ResultsSection";
 import LatestInsightsSection from "@/components/LatestInsightsSection";
 import FeaturedCredentialsSection from "@/components/FeaturedCredentialsSection";
@@ -72,6 +72,32 @@ const homeSchema = {
       about: { "@id": `${SITE_URL}/#person` },
       mainEntity: { "@id": `${SITE_URL}/#person` },
     },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${SITE_URL}/#service`,
+      name: "Hitesh Jaganiya, Digital Marketing Consultant",
+      url: `${SITE_URL}/`,
+      image: `${SITE_URL}/hitesh-jaganiya-digital-marketing-consultant.jpg`,
+      telephone: "+91-9998311492",
+      founder: { "@id": `${SITE_URL}/#person` },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Ahmedabad",
+        addressRegion: "Gujarat",
+        addressCountry: "IN",
+      },
+      areaServed: { "@type": "City", name: "Ahmedabad" },
+      knowsAbout: ["SEO", "AI SEO and GEO", "Google Ads", "Google Analytics", "Digital marketing strategy"],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/#faq`,
+      mainEntity: consultantFaqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    },
   ],
 };
 
@@ -79,10 +105,10 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Hitesh Jaganiya | Digital Marketing Consultant in Ahmedabad</title>
+        <title>Digital Marketing Consultant in Ahmedabad | Hitesh Jaganiya</title>
         <meta
           name="description"
-          content="Hitesh Jaganiya, Digital Marketing Consultant in Ahmedabad, offering SEO, Google Ads, and performance-focused digital marketing strategies."
+          content="Digital marketing consultant in Ahmedabad with 11+ years of experience in SEO, AI SEO (GEO) and Google Ads. See how I work and what affects the cost."
         />
         <meta name="author" content="Hitesh Jaganiya" />
         <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -91,22 +117,28 @@ const Index = () => {
         <link rel="alternate" hrefLang="x-default" href={`${SITE_URL}/`} />
         <meta
           property="og:title"
-          content="Hitesh Jaganiya | Digital Marketing Consultant in Ahmedabad"
+          content="Digital Marketing Consultant in Ahmedabad | Hitesh Jaganiya"
         />
         <meta
           property="og:description"
-          content="Hitesh Jaganiya, Digital Marketing Consultant in Ahmedabad, offering SEO, Google Ads, and performance-focused digital marketing strategies."
+          content="Digital marketing consultant in Ahmedabad with 11+ years of experience in SEO, AI SEO (GEO) and Google Ads. See how I work and what affects the cost."
         />
         <meta property="og:url" content={`${SITE_URL}/`} />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Hitesh Jaganiya" />
+        <meta property="og:image" content="https://www.hiteshjaganiya.com/hitesh-jaganiya-digital-marketing-consultant.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Hitesh Jaganiya, Digital Marketing Consultant in Ahmedabad" />
+        <meta name="twitter:image" content="https://www.hiteshjaganiya.com/hitesh-jaganiya-digital-marketing-consultant.jpg" />
+        <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Hitesh Jaganiya | Digital Marketing Consultant in Ahmedabad"
+          content="Digital Marketing Consultant in Ahmedabad | Hitesh Jaganiya"
         />
         <meta
           name="twitter:description"
-          content="Hitesh Jaganiya, Digital Marketing Consultant in Ahmedabad, offering SEO, Google Ads, and performance-focused digital marketing strategies."
+          content="Digital marketing consultant in Ahmedabad with 11+ years of experience in SEO, AI SEO (GEO) and Google Ads. See how I work and what affects the cost."
         />
         <script type="application/ld+json">{JSON.stringify(homeSchema)}</script>
       </Helmet>

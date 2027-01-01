@@ -43,10 +43,12 @@ import SeoOrGoogleAdsFirst from "./pages/blog/SeoOrGoogleAdsFirst";
 import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
+import NotFound from "./pages/NotFound";
 
 const routes: Record<string, React.ComponentType> = {
   "/": Index,
   "/blog": Blog,
+  "/404": NotFound,
   "/thank-you": ThankYou,
   "/digital-card": DigitalCard,
   "/seo-ai-checklist": SeoAiChecklist,

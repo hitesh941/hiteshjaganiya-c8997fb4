@@ -1,4 +1,4 @@
-const faqs = [
+export const consultantFaqs = [
   {
     question: "What does a digital marketing consultant do?",
     answer:
@@ -36,7 +36,7 @@ const ConsultantFaqSection = () => {
           </div>
 
           <div className="grid md:grid-cols-2 gap-x-10 lg:gap-x-16 gap-y-10">
-            {faqs.map((faq) => (
+            {consultantFaqs.map((faq) => (
               <div key={faq.question}>
                 <h3 className="text-lg md:text-xl font-semibold text-foreground mb-3">
                   {faq.question}

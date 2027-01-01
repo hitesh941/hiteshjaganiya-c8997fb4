@@ -60,11 +60,9 @@ const RouteSeo = () => {
   const isGoogleMeta = pathname === googleMetaPath;
   const isRealEstate = pathname === realEstatePath;
   const isBlogArticle = pathname.startsWith("/blog/");
-  const isHome = pathname === "/";
   const isThankYou = pathname === "/thank-you";
   const isDigitalCard = pathname === "/digital-card";
   const isSeoAiChecklist = pathname === "/seo-ai-checklist";
-  const isNotFound = pathname !== "/" && pathname !== "/blog" && !pathname.startsWith("/blog/") && !isThankYou;
 
   if (isThankYou) return <Helmet><title>Thank You | Hitesh Jaganiya</title><meta name="description" content="Thank you for contacting Hitesh Jaganiya. Your message has been submitted successfully." /><meta name="robots" content="noindex, follow" /><link rel="canonical" href={`${SITE_URL}/thank-you`} /></Helmet>;
   if (isSeoAiChecklist) return null;
@@ -91,8 +89,6 @@ const RouteSeo = () => {
     return <Helmet><title>{title}</title><meta name="description" content={description} /><meta name="robots" content="index, follow, max-image-preview:large" /><meta name="author" content={PUBLISHER_NAME} /><meta name="publisher" content={PUBLISHER_NAME} /><link rel="canonical" href={url} /><link rel="alternate" hrefLang="en-IN" href={url} /><meta property="article:publisher" content={PUBLISHER_URL} /><meta property="og:type" content="article" /><meta property="og:site_name" content={PUBLISHER_NAME} /><meta property="og:title" content={title} /><meta property="og:description" content={description} /><meta property="og:url" content={url} /><meta property="og:image" content={image} /><meta property="og:image:alt" content="SEO for real estate businesses in Ahmedabad" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:locale" content="en_IN" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={title} /><meta name="twitter:description" content={description} /><meta name="twitter:image" content={image} /><meta name="twitter:image:alt" content="SEO for real estate businesses in Ahmedabad" /></Helmet>;
   }
   if (isBlogArticle) return <Helmet><meta name="publisher" content={PUBLISHER_NAME} /><meta property="article:publisher" content={PUBLISHER_URL} /></Helmet>;
-  if (isHome) return <Helmet><title>Hitesh Jaganiya | Digital Marketing Consultant in Ahmedabad</title><meta name="description" content="Hitesh Jaganiya is a Digital Marketing Consultant in Ahmedabad helping businesses grow with SEO, Google Ads, and data-driven digital marketing strategies." /><meta name="robots" content="index, follow, max-image-preview:large" /><link rel="canonical" href={`${SITE_URL}/`} /></Helmet>;
-  if (isNotFound) return <Helmet><meta name="robots" content="noindex, follow" /></Helmet>;
   return null;
 };
 

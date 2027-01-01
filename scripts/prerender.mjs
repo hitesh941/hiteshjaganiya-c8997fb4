@@ -95,8 +95,8 @@ const seoOverrides = {
     description: "Digital business card for Hitesh Jaganiya, Digital Marketing Consultant in Ahmedabad. Call, WhatsApp, email, save contact and connect online.",
   },
   "/": {
-    title: "Hitesh Jaganiya | Digital Marketing Consultant in Ahmedabad",
-    description: "Hitesh Jaganiya, Digital Marketing Consultant in Ahmedabad, offering SEO, Google Ads, and performance-focused digital marketing strategies.",
+    title: "Digital Marketing Consultant in Ahmedabad | Hitesh Jaganiya",
+    description: "Digital marketing consultant in Ahmedabad with 11+ years of experience in SEO, AI SEO (GEO) and Google Ads. See how I work and what affects the cost.",
   },
   "/blog/top-8-digital-marketing-agencies-in-ahmedabad": {
     title: "Top 8 Digital Marketing Agencies in Ahmedabad (2026): An Independent Guide",
@@ -334,5 +334,14 @@ for (const route of routes) {
   }
   console.log(`Prerendered ${route}`);
 }
+
+// Real 404 page: vercel.json serves this with status 404 for any unknown URL.
+const notFound = render("/404");
+await fs.writeFile(
+  path.join(distDir, "404.html"),
+  template.replace("<!--__PRERENDERED_ROOT__-->", `<div id="root">${notFound.html}</div>`).replace("</head>", `${helmetToHead(notFound.helmet)}\n</head>`),
+  "utf8",
+);
+console.log("Prerendered /404.html");
 
 await fs.rm(serverDir, { recursive: true, force: true });
