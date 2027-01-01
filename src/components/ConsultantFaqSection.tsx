@@ -1,4 +1,8 @@
-export const consultantFaqs = [
+import { Link } from "react-router-dom";
+
+type ConsultantFaq = { question: string; answer: string; link?: { to: string; label: string } };
+
+export const consultantFaqs: ConsultantFaq[] = [
   {
     question: "What does a digital marketing consultant do?",
     answer:
@@ -17,7 +21,30 @@ export const consultantFaqs = [
   {
     question: "Should a business start with SEO or Google Ads?",
     answer:
-      "It depends on the customer journey, urgency, competition and available budget. Google Ads can provide faster testing and demand capture, while SEO can build a longer-term acquisition channel. My comparison of Google Ads and Meta Ads explains how I think about paid-channel selection, and the SEO guides on this site go deeper into organic growth.",
+      "It depends on the customer journey, urgency, competition and available budget. Google Ads can provide faster testing and demand capture, while SEO can build a longer-term acquisition channel. My guide on SEO or Google Ads first goes through the order I suggest at different budgets.",
+    link: { to: "/blog/seo-or-google-ads-first", label: "Read: SEO or Google Ads first?" },
+  },
+  {
+    question: "How soon will I see results?",
+    answer:
+      "It depends on the channel. Google Ads can bring enquiries soon after the ads are approved, but the first weeks are mostly for learning which searches are worth paying for. SEO usually takes months, and a new website in a competitive market can take longer. Nobody can guarantee a date or a ranking.",
+    link: { to: "/blog/how-long-does-seo-take", label: "Read: How long does SEO take?" },
+  },
+  {
+    question: "Can a small business with a low budget work with a consultant?",
+    answer:
+      "Yes, if the work is kept narrow. With a small budget, start with what costs little: a complete Google Business Profile, clear service pages and proper tracking of calls and WhatsApp enquiries. Then put money into one channel instead of spreading it across four.",
+    link: { to: "/blog/local-seo-checklist-ahmedabad", label: "Read: Local SEO checklist" },
+  },
+  {
+    question: "Who should own the ad account, website and data?",
+    answer:
+      "You should. The Google Ads account, Analytics, Search Console, domain and website should be in your business name, with access given to whoever does the work. If you change your consultant or agency later, your history stays with you.",
+  },
+  {
+    question: "What should I ask before hiring a digital marketing consultant?",
+    answer:
+      "Ask who will do the work, how enquiries will be tracked, what will happen in the first month, what is not included in the fee, and how you can stop if it is not working. Be careful with anyone who guarantees a number one ranking or a fixed number of leads.",
   },
 ];
 
@@ -42,6 +69,11 @@ const ConsultantFaqSection = () => {
                   {faq.question}
                 </h3>
                 <p className="text-muted-foreground leading-relaxed">{faq.answer}</p>
+                {faq.link && (
+                  <Link to={faq.link.to} className="mt-3 inline-block font-semibold text-primary hover:underline">
+                    {faq.link.label}
+                  </Link>
+                )}
               </div>
             ))}
           </div>
