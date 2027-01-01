@@ -59,14 +59,15 @@ export const FitLists = ({ yes, no }: { yes: string[]; no: string[] }) => (
   </div>
 );
 
-type Props = { slug: string; title: string; description: string; h1: string; serviceType: string; intro: ReactNode; faqs: [string, string][]; guides: [string, string][]; children: ReactNode };
+type Props = { slug: string; title: string; description: string; h1: string; serviceType: string; intro: ReactNode; faqs: [string, string][]; guides: [string, string][]; video?: { id: string; title: string; description: string; uploadDate: string }; children: ReactNode };
 
-const ServicePage = ({ slug, title, description, h1, serviceType, intro, faqs, guides, children }: Props) => {
+const ServicePage = ({ slug, title, description, h1, serviceType, intro, faqs, guides, video, children }: Props) => {
   const url = `${SITE_URL}/${slug}`;
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "Service", "@id": `${url}#service`, name: h1, serviceType, description, url, areaServed: { "@type": "City", name: "Ahmedabad" }, provider: { "@type": "Person", "@id": `${SITE_URL}/#person`, name: "Hitesh Jaganiya", url: `${SITE_URL}/`, jobTitle: "Digital Marketing Consultant" } },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` }, { "@type": "ListItem", position: 2, name: h1, item: url }] },
     { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+    ...(video ? [{ "@type": "VideoObject", "@id": `${url}#video`, name: video.title, description: video.description, thumbnailUrl: `https://i.ytimg.com/vi/${video.id}/oardefault.jpg`, uploadDate: video.uploadDate, embedUrl: `https://www.youtube.com/embed/${video.id}`, creator: { "@id": `${SITE_URL}/#person` } }] : []),
   ] };
   return (
     <div className="min-h-screen bg-background"><Helmet>
