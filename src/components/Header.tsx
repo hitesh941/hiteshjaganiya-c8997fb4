@@ -1,10 +1,18 @@
 import { Menu, X, ChevronDown } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 
+const serviceLinks = [
+  { label: "SEO", to: "/seo-consultant-ahmedabad" },
+  { label: "Google Ads", to: "/google-ads-consultant-ahmedabad" },
+  { label: "AI SEO and GEO", to: "/ai-seo-geo-consultant-ahmedabad" },
+];
+
 const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  // Hitesh asked for the Top 8 post to stay exactly as it is, so its menu doesn't change either.
+  const showServiceLinks = !useLocation().pathname.startsWith("/blog/top-8-digital-marketing-agencies-in-ahmedabad");
 
   const navItems = [
     { label: "About", href: "/#about" },
@@ -23,7 +31,18 @@ const Header = () => {
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
-            {navItems.map((item) => (
+            {navItems.map((item) => item.label === "Services" && showServiceLinks ? (
+              <div key={item.label} className="relative group">
+                <a href={item.href} className="inline-flex items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200">
+                  {item.label} <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                </a>
+                <div className="invisible absolute left-0 top-full z-50 min-w-56 translate-y-2 rounded-xl border border-border bg-background p-2 opacity-0 shadow-lg transition-all duration-150 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                  {serviceLinks.map((service) => (
+                    <Link key={service.to} to={service.to} className="block rounded-lg px-4 py-3 text-sm font-medium text-foreground hover:bg-muted transition-colors">{service.label}</Link>
+                  ))}
+                </div>
+              </div>
+            ) : (
               <a key={item.label} href={item.href} className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200">
                 {item.label}
               </a>
@@ -69,6 +88,16 @@ const Header = () => {
                   {item.label}
                 </Link>
               ))}
+              {showServiceLinks && (
+                <div className="space-y-2">
+                  <p className="text-base font-semibold text-foreground">Services in detail</p>
+                  {serviceLinks.map((service) => (
+                    <Link key={service.to} to={service.to} className="block pl-4 text-base font-medium text-muted-foreground hover:text-foreground transition-colors duration-200" onClick={() => setMobileMenuOpen(false)}>
+                      {service.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
               <div className="space-y-2">
                 <p className="text-base font-semibold text-foreground">Resources</p>
                 <Link to="/seo-ai-checklist" className="block pl-4 text-base font-medium text-muted-foreground hover:text-foreground transition-colors duration-200" onClick={() => setMobileMenuOpen(false)}>

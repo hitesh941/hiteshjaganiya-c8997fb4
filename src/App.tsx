@@ -45,6 +45,9 @@ import DailyWhatsappLeadReportN8n from "./pages/blog/DailyWhatsappLeadReportN8n"
 import SeoOrGoogleAdsFirst from "./pages/blog/SeoOrGoogleAdsFirst";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import SeoConsultantAhmedabad from "./pages/services/SeoConsultantAhmedabad";
+import GoogleAdsConsultantAhmedabad from "./pages/services/GoogleAdsConsultantAhmedabad";
+import AiSeoGeoConsultant from "./pages/services/AiSeoGeoConsultant";
 import NotFound from "./pages/NotFound";
 
 const SITE_URL = "https://www.hiteshjaganiya.com";
@@ -104,6 +107,9 @@ const App = () => (
           <Route path="/blog" element={<Blog />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/seo-consultant-ahmedabad" element={<SeoConsultantAhmedabad />} />
+          <Route path="/google-ads-consultant-ahmedabad" element={<GoogleAdsConsultantAhmedabad />} />
+          <Route path="/ai-seo-geo-consultant-ahmedabad" element={<AiSeoGeoConsultant />} />
           <Route path="/thank-you" element={<ThankYou />} />
           <Route path="/digital-card" element={<DigitalCard />} />
           <Route path="/seo-ai-checklist" element={<SeoAiChecklist />} />

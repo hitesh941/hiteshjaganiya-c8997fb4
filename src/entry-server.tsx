@@ -44,6 +44,9 @@ import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
 import NotFound from "./pages/NotFound";
+import SeoConsultantAhmedabad from "./pages/services/SeoConsultantAhmedabad";
+import GoogleAdsConsultantAhmedabad from "./pages/services/GoogleAdsConsultantAhmedabad";
+import AiSeoGeoConsultant from "./pages/services/AiSeoGeoConsultant";
 
 const routes: Record<string, React.ComponentType> = {
   "/": Index,
@@ -86,6 +89,9 @@ const routes: Record<string, React.ComponentType> = {
   "/blog/keyword-research-local-business-free-tools": KeywordResearchLocalBusinessFreeTools,
   "/about": About,
   "/contact": Contact,
+  "/seo-consultant-ahmedabad": SeoConsultantAhmedabad,
+  "/google-ads-consultant-ahmedabad": GoogleAdsConsultantAhmedabad,
+  "/ai-seo-geo-consultant-ahmedabad": AiSeoGeoConsultant,
   "/blog/daily-whatsapp-lead-report-n8n": DailyWhatsappLeadReportN8n,
   "/blog/seo-or-google-ads-first": SeoOrGoogleAdsFirst,
 };

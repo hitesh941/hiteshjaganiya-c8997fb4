@@ -1,17 +1,20 @@
 import { ArrowRight, Brain, Target, TrendingUp, Search, Share2, MousePointerClick } from "lucide-react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 const ServicesSection = () => {
-  const services = [
+  const services: { icon: typeof Search; title: string; description: string; features: string[]; link?: { to: string; label: string } }[] = [
     {
       icon: Search,
       title: "SEO",
+      link: { to: "/seo-consultant-ahmedabad", label: "SEO consultant in Ahmedabad" },
       description: "Rank higher on Google and get found by the people already searching for what you offer.",
       features: ["On-Page Optimization", "Technical SEO", "Local SEO"],
     },
     {
       icon: MousePointerClick,
       title: "Google Ads",
+      link: { to: "/google-ads-consultant-ahmedabad", label: "Google Ads consultant in Ahmedabad" },
       description: "Drive targeted traffic and qualified leads with focused PPC campaigns and ongoing optimisation.",
       features: ["Search Campaigns", "Conversion Tracking", "Budget Optimisation"],
     },
@@ -36,6 +39,7 @@ const ServicesSection = () => {
     {
       icon: Target,
       title: "AI SEO & GEO",
+      link: { to: "/ai-seo-geo-consultant-ahmedabad", label: "AI SEO and GEO consultant" },
       description: "Help your business get found and mentioned in AI answers, from Google AI Overviews to ChatGPT and Gemini.",
       features: ["AI Search Visibility", "Generative Engine Optimization (GEO)", "Answer Engine Optimization (AEO)"],
     },
@@ -82,6 +86,12 @@ const ServicesSection = () => {
                   </li>
                 ))}
               </ul>
+              {service.link && (
+                <Link to={service.link.to} className="mt-5 inline-flex items-center gap-2 font-semibold text-primary hover:underline">
+                  {service.link.label}
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              )}
             </div>
           ))}
         </div>
