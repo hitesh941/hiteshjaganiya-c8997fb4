@@ -49,6 +49,7 @@ import SeoConsultantAhmedabad from "./pages/services/SeoConsultantAhmedabad";
 import GoogleAdsConsultantAhmedabad from "./pages/services/GoogleAdsConsultantAhmedabad";
 import AiSeoGeoConsultant from "./pages/services/AiSeoGeoConsultant";
 import NotFound from "./pages/NotFound";
+import ScrollToTop from "./components/ScrollToTop";
 
 const SITE_URL = "https://www.hiteshjaganiya.com";
 const PUBLISHER_NAME = "Hitesh Jaganiya";
@@ -102,6 +103,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster /><Sonner />
       <BrowserRouter>
+        <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/blog" element={<Blog />} />
