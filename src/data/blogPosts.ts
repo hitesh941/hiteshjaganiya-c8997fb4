@@ -16,6 +16,19 @@ export interface BlogPostMeta {
 
 export const blogPosts: BlogPostMeta[] = [
   {
+    slug: "seo-or-google-ads-first",
+    title: "SEO or Google Ads First? What Worked for One Business",
+    description: "Should you start with SEO or Google Ads? One real project with its budget, timeline and results, plus a plan for smaller budgets.",
+    excerpt: "One real project with its budget, timeline and results, plus a practical plan if you have ₹300 a day, ₹1,000 a day or no ad budget at all.",
+    cover: "/seo-or-google-ads-first.jpg",
+    coverAlt: "SEO or Google Ads first: Google Ads covers the early months while SEO grows",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    readingTime: "12 min read",
+    category: "SEO & Google Ads",
+    keywords: ["SEO or Google Ads first", "SEO vs Google Ads", "Google Ads small budget India", "small business marketing"],
+  },
+  {
     slug: "daily-whatsapp-lead-report-n8n",
     title: "Get a Daily WhatsApp Lead Report Automatically (Using n8n)",
     description: "Get yesterday's lead count on WhatsApp every morning. The five-step n8n workflow I use, with real costs, setup tips and common errors to avoid.",

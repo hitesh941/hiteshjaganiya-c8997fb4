@@ -42,6 +42,7 @@ import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbs
 import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklist";
 import KeywordResearchLocalBusinessFreeTools from "./pages/blog/KeywordResearchLocalBusinessFreeTools";
 import DailyWhatsappLeadReportN8n from "./pages/blog/DailyWhatsappLeadReportN8n";
+import SeoOrGoogleAdsFirst from "./pages/blog/SeoOrGoogleAdsFirst";
 import NotFound from "./pages/NotFound";
 
 const SITE_URL = "https://www.hiteshjaganiya.com";
@@ -135,6 +136,7 @@ const App = () => (
           <Route path="/blog/website-redesign-seo-checklist" element={<WebsiteRedesignSeoChecklist />} />
     <Route path="/blog/keyword-research-local-business-free-tools" element={<KeywordResearchLocalBusinessFreeTools />} />
           <Route path="/blog/daily-whatsapp-lead-report-n8n" element={<DailyWhatsappLeadReportN8n />} />
+          <Route path="/blog/seo-or-google-ads-first" element={<SeoOrGoogleAdsFirst />} />
           <Route path="/blog/instagram-marketing-ahmedabad" element={<InstagramMarketingAhmedabad />} />
           <Route path="/blog/get-mentioned-chatgpt-ai-search" element={<GetMentionedChatGPTAiSearch />} />
           <Route path="/blog/chatgpt-ads-india-spend-money" element={<ChatgptAdsIndia />} />

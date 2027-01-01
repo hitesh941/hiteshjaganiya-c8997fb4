@@ -44,6 +44,7 @@ const routes = [
   "/blog/website-redesign-seo-checklist",
   "/blog/keyword-research-local-business-free-tools",
   "/blog/daily-whatsapp-lead-report-n8n",
+  "/blog/seo-or-google-ads-first",
 ];
 
 const seoOverrides = {

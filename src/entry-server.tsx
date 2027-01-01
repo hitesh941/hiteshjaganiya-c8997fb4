@@ -37,6 +37,7 @@ import MetaAdsSchoolAdmissionsCbse from "./pages/blog/MetaAdsSchoolAdmissionsCbs
 import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklist";
 import KeywordResearchLocalBusinessFreeTools from "./pages/blog/KeywordResearchLocalBusinessFreeTools";
 import DailyWhatsappLeadReportN8n from "./pages/blog/DailyWhatsappLeadReportN8n";
+import SeoOrGoogleAdsFirst from "./pages/blog/SeoOrGoogleAdsFirst";
 import ThankYou from "./pages/ThankYou";
 import DigitalCard from "./pages/DigitalCard";
 import Blog from "./pages/Blog";
@@ -80,6 +81,7 @@ const routes: Record<string, React.ComponentType> = {
   "/blog/website-redesign-seo-checklist": WebsiteRedesignSeoChecklist,
   "/blog/keyword-research-local-business-free-tools": KeywordResearchLocalBusinessFreeTools,
   "/blog/daily-whatsapp-lead-report-n8n": DailyWhatsappLeadReportN8n,
+  "/blog/seo-or-google-ads-first": SeoOrGoogleAdsFirst,
 };
 
 export function render(url: string) {
