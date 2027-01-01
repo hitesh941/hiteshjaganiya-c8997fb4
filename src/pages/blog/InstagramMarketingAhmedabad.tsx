@@ -123,7 +123,7 @@ const InstagramMarketingAhmedabad = () => (
                   <section id="intro" aria-labelledby="intro-heading">
                     <h2 id="intro-heading" className="text-3xl font-bold text-foreground tracking-tight">Instagram Marketing for Ahmedabad Businesses: Start With Fit</h2>
                     <p>Let me start with the part most agencies won't tell you: Instagram is a poor use of time for a lot of Ahmedabad businesses, and the ones it does suit usually measure it wrong.</p>
-                    <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11 years of experience, certified in Google Ads and Google Analytics. This is a straight assessment of when Instagram is worth your effort here, what actually produces business when it is, and what to stop paying for. If you need broader support, visit my homepage as a <Link to="/" className="font-semibold text-primary hover:underline">Digital Marketing Consultant in Ahmedabad</Link>.</p>
+                    <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience, certified in Google Ads and Google Analytics. This is a straight assessment of when Instagram is worth your effort here, what actually produces business when it is, and what to stop paying for. If you need broader support, visit my homepage as a <Link to="/" className="font-semibold text-primary hover:underline">Digital Marketing Consultant in Ahmedabad</Link>.</p>
                   </section>
                   <section id="fit" aria-labelledby="fit-heading">
                     <h2 id="fit-heading" className="text-3xl font-bold text-foreground tracking-tight">First: Does Instagram Suit Your Business at All?</h2>

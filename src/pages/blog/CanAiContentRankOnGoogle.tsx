@@ -104,7 +104,7 @@ const CanAiContentRankOnGoogle = () => {
                     <p>I get asked this question almost every week now, usually by a founder who&apos;s just tried an AI writing tool for the first time and either got excited about how fast it worked, or nervous that Google might quietly punish them for using it. Both reactions are understandable. Neither is quite right.</p>
                     <p>If you’re looking for a practical partner to turn this into a measurable growth plan, I also work as a <Link to="/" className="text-primary font-semibold hover:underline">Digital Marketing Consultant in Ahmedabad</Link>.</p>
                     <p><strong className="text-foreground">Yes, AI content can rank on Google in 2026</strong> — but that answer needs more nuance than a yes or no. &quot;AI content&quot; covers everything from a lazy, unedited first draft dumped straight onto a page, to a carefully researched, fact-checked, expert-reviewed article that happened to start as an AI draft. Those two things can perform very differently in search.</p>
-                    <p>I&apos;m Hitesh Jaganiya, a digital marketing consultant with 11 years of experience, certified in Google Ads and Google Analytics. I want to walk through what&apos;s actually true here, based on real data and how Google has publicly explained its own position — not the extreme takes you&apos;ll see on either side of this debate.</p>
+                    <p>I&apos;m Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience, certified in Google Ads and Google Analytics. I want to walk through what&apos;s actually true here, based on real data and how Google has publicly explained its own position — not the extreme takes you&apos;ll see on either side of this debate.</p>
                   </section>
 
                   <section>
@@ -143,7 +143,7 @@ const CanAiContentRankOnGoogle = () => {
 
                   <section>
                     <h2 className="text-3xl font-bold text-foreground tracking-tight">How This Article Was Written</h2>
-                    <p>It would be strange to write a whole article about AI content without being clear about how this one was made: this post was drafted with AI assistance, then fact-checked, restructured and edited by me before publishing. The data points were checked against the source material rather than taken on trust. The opinions, framing and parts drawn from 11 years of doing this work are mine.</p>
+                    <p>It would be strange to write a whole article about AI content without being clear about how this one was made: this post was drafted with AI assistance, then fact-checked, restructured and edited by me before publishing. The data points were checked against the source material rather than taken on trust. The opinions, framing and parts drawn from 11+ years of doing this work are mine.</p>
                     <p>That is the process I&apos;m recommending above. If you use automation in content creation, the important question is what human judgment and value you add before the page goes live.</p>
                   </section>
 

@@ -163,7 +163,7 @@ const WhatIsCompetitiveBenchmarking = () => {
                 <div className="max-w-4xl space-y-10 text-[17px] md:text-[18px] text-muted-foreground leading-[1.8]">
                   <section>
                     <p>Most business owners already do a rough version of this without calling it anything. You check what a competitor is posting, notice their website looks faster than yours, or hear they're ranking above you for a search term you care about. That's the instinct behind competitive benchmarking — it just isn't benchmarking yet, because there's no measurement and no decision attached to it.</p>
-                    <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11 years of experience. This is a beginner's guide to what competitive benchmarking actually is, how to run one properly, and — the part most guides skip — where it stops being useful.</p>
+                    <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience. This is a beginner's guide to what competitive benchmarking actually is, how to run one properly, and — the part most guides skip — where it stops being useful.</p>
                   </section>
 
                   <section>

@@ -130,7 +130,7 @@ const BusinessNotShowingGoogleMapsAhmedabad = () => {
                     </p>
                     <p>If you’re looking for a practical partner to turn this into a measurable growth plan, I also work as a <Link to="/" className="text-primary font-semibold hover:underline">Digital Marketing Consultant in Ahmedabad</Link>.</p>
                     <p>
-                      I&apos;m Hitesh Jaganiya, a digital marketing consultant with 11 years of experience, certified in Google Ads and Google Analytics. Local visibility issues like this come up constantly in my work, and most of the time the fix is more straightforward than people expect — it just requires knowing where to actually look. Here&apos;s how I&apos;d work through this problem systematically.
+                      I&apos;m Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience, certified in Google Ads and Google Analytics. Local visibility issues like this come up constantly in my work, and most of the time the fix is more straightforward than people expect — it just requires knowing where to actually look. Here&apos;s how I&apos;d work through this problem systematically.
                     </p>
                   </section>
 

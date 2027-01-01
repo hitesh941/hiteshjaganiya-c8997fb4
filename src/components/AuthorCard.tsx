@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Linkedin, Globe, Mail } from "lucide-react";
+import { Linkedin, Mail } from "lucide-react";
 import authorPhoto from "@/assets/hitesh-new-profile.png";
 
 const AuthorCard = () => {
@@ -18,7 +18,7 @@ const AuthorCard = () => {
           </p>
           <h2 className="text-xl font-bold text-foreground mb-2">Hitesh Jaganiya</h2>
           <p className="text-muted-foreground mb-4">
-            Digital Marketing Consultant based in Ahmedabad with 11 years of hands-on
+            Digital Marketing Consultant based in Ahmedabad with 11+ years of hands-on
             experience in SEO, Google Ads and growth strategy. His work also covers AI SEO and
             GEO (generative engine optimization), which help businesses get found in AI search.
             Google Ads and Google Analytics certified, and uses tools such as HubSpot and
@@ -35,14 +35,6 @@ const AuthorCard = () => {
               className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
             >
               <Linkedin className="w-4 h-4" /> LinkedIn
-            </a>
-            <a
-              href="https://www.hitzdigitalmarketing.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
-            >
-              <Globe className="w-4 h-4" /> Hitz Digital Marketing
             </a>
             <a
               href="mailto:hphitesh941@gmail.com"

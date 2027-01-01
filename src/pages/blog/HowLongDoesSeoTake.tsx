@@ -121,7 +121,7 @@ const HowLongDoesSeoTake = () => {
                   <section>
                     <p>Every client asks this within the first two meetings, and every honest consultant gives the same unsatisfying answer: it depends, but longer than you'd like. We say three to six months because that's what experience suggests, not because anyone outside Google could prove it.</p>
                     <p>That changed slightly last week. At Google's Search Central Live Deep Dive event in Barcelona, Gary Illyes presented internal Google data on how long various search processes actually take — crawling, indexing, and getting changes to show in results. It was reported by Barry Schwartz at Search Engine Roundtable and by attendees including John Campbell and Neil McCarthy.</p>
-                    <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11 years of experience, certified in Google Ads and Google Analytics. Below is what those numbers actually mean if you're a business owner wondering why nothing has happened yet.</p>
+                    <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience, certified in Google Ads and Google Analytics. Below is what those numbers actually mean if you're a business owner wondering why nothing has happened yet.</p>
                   </section>
 
                   <section>

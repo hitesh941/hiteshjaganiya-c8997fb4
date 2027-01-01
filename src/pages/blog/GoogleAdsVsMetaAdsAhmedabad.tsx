@@ -226,7 +226,7 @@ const GoogleAdsVsMetaAdsAhmedabad = () => (
                   Almost every founder I talk to in Ahmedabad asks some version of the same question when they're ready to spend on advertising for the first time: Google or Meta? Usually they've heard both are "essential," their budget only stretches to one right now, and nobody's given them a straight answer on which to start with.
                 </p>
                 <p>
-                  I'm <Link to="/" className="text-primary font-semibold hover:underline">Hitesh Jaganiya, a digital marketing consultant in Ahmedabad</Link>. I've spent 11 years in digital marketing here in Ahmedabad, and I'm certified in Google Ads and Google Analytics. I use tools such as HubSpot and SEMrush for strategy and reporting. This isn't going to be a "it depends" non-answer — it does depend on a few specific things, but I'll walk you through exactly what those things are so you can actually decide for your own business, not just take my word for it.
+                  I'm <Link to="/" className="text-primary font-semibold hover:underline">Hitesh Jaganiya, a digital marketing consultant in Ahmedabad</Link>. I've spent 11+ years in digital marketing here in Ahmedabad, and I'm certified in Google Ads and Google Analytics. I use tools such as HubSpot and SEMrush for strategy and reporting. This isn't going to be a "it depends" non-answer — it does depend on a few specific things, but I'll walk you through exactly what those things are so you can actually decide for your own business, not just take my word for it.
                 </p>
 
                 {sections.map((section) => (

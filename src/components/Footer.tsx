@@ -1,10 +1,9 @@
-import { Linkedin, Mail, Globe, Facebook, Instagram } from "lucide-react";
+import { Linkedin, Mail, Facebook, Instagram } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: Globe, href: "https://www.hitzdigitalmarketing.com/", label: "Website" },
     { icon: Facebook, href: "https://www.facebook.com/hitesh231016", label: "Facebook" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/hiteshjaganiya/", label: "LinkedIn" },
     { icon: Instagram, href: "https://www.instagram.com/jaganiyahitesh/", label: "Instagram" },

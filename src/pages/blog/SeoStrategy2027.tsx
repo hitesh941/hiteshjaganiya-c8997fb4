@@ -153,7 +153,7 @@ const SeoStrategy2027 = () => {
                       <section aria-labelledby="intro">
                         <h2 id="intro" className="text-3xl font-bold text-foreground tracking-tight">What Is Changing in SEO for 2027?</h2>
                         <p>Brian Dean, founder of Backlinko and Exploding Topics, has been discussing how SEO needs to adapt as AI changes search and content production. His broader work on <a className="text-primary font-semibold hover:underline" href="https://explodingtopics.com/author/brian-dean" target="_blank" rel="noreferrer noopener">modern SEO strategy</a> is useful context for the five shifts below. I watched the five-strategy discussion and compared it with what I've been seeing in client accounts over the past year.</p>
-                        <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11 years of experience. The goal here is not to repeat advice written for American SaaS companies with large content teams. It is to translate these shifts for <strong>small and mid-sized businesses in India</strong>, where budgets, teams and local competition are different.</p>
+                        <p>I'm Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience. The goal here is not to repeat advice written for American SaaS companies with large content teams. It is to translate these shifts for <strong>small and mid-sized businesses in India</strong>, where budgets, teams and local competition are different.</p>
                       </section>
 
                       <section id="shift-1" aria-labelledby="shift-1-heading" className="scroll-mt-28">

@@ -119,7 +119,7 @@ const HowToIncreaseGoogleReviews = () => (
                 <section aria-label="Introduction">
                   <p>Almost every guide on this topic is written for American businesses, which is why the advice usually starts with “send a follow-up email.” Many Indian businesses do not have customers’ email addresses, and even when they do, those emails can go unopened.</p>
                   <p>What often works better locally is simpler: a WhatsApp message at the right moment, a QR code at the counter, or a polite request during handover. The key is making it easy for customers to leave honest feedback without pressuring them.</p>
-                  <p>I’m Hitesh Jaganiya, a digital marketing consultant with 11 years of experience and certifications in Google Ads and Google Analytics. Here’s a practical process for getting more genuine Google reviews while respecting Google’s rules. If you need help with your wider local visibility, I also work as a <Link to="/" className="text-primary font-semibold hover:underline">Digital Marketing Consultant in Ahmedabad</Link>.</p>
+                  <p>I’m Hitesh Jaganiya, a digital marketing consultant with 11+ years of experience and certifications in Google Ads and Google Analytics. Here’s a practical process for getting more genuine Google reviews while respecting Google’s rules. If you need help with your wider local visibility, I also work as a <Link to="/" className="text-primary font-semibold hover:underline">Digital Marketing Consultant in Ahmedabad</Link>.</p>
                 </section>
 
                 <section aria-labelledby="why-reviews-matter">
