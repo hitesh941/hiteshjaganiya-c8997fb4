@@ -314,10 +314,7 @@ function applySeoOverrides(page, route) {
   output = output.replace(/<meta\s+name=["']twitter:title["'][^>]*>/i, `<meta name="twitter:title" content="${override.title}">`);
   output = output.replace(/<meta\s+name=["']twitter:description["'][^>]*>/i, `<meta name="twitter:description" content="${override.description}">`);
   if (override.h1) output = output.replace(/<h1\b([^>]*)>[\s\S]*?<\/h1>/i, `<h1$1>${override.h1}</h1>`);
-  if (override.alt && route === "/blog/top-8-digital-marketing-agencies-in-ahmedabad") {
-    // Hitesh asked for this page to stay exactly as it is because it ranks well. Don't change its output.
-    output = output.replace(/<img\b([^>]*?)alt=["'][^"']*["']([^>]*)>/gi, `<img$1alt="${override.alt}"$2>`);
-  } else if (override.alt) {
+  if (override.alt) {
     const coverPath = (output.match(/<meta[^>]*property=["']og:image["'][^>]*content=["']https?:\/\/[^/]+(\/[^"']+)["']/i) || [])[1];
     let coverDone = false;
     output = output.replace(/<img\b[^>]*>/gi, (img) => {
