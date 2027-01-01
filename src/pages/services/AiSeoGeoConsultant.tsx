@@ -1,12 +1,4 @@
-import YouTubeVideo from "@/components/YouTubeVideo";
 import ServicePage, { DataTable, Ext, FitLists, In, Section, WorkList } from "@/components/ServicePage";
-
-const video = {
-  id: "NEuvZCr4JYM",
-  title: "SEO in 2015 vs 2026: Does AI Mention Your Brand?",
-  description: "Hitesh Jaganiya explains how SEO changed between 2015 and 2026, and why the question today is whether AI tools mention your brand.",
-  uploadDate: "2027-01-01T17:00:00+05:30",
-};
 
 const faqs: [string, string][] = [
   ["What is GEO in digital marketing?", "GEO means generative engine optimization. It is the work of helping AI tools such as Google AI Overviews, ChatGPT and Gemini find, understand and mention your business. AEO, or answer engine optimization, is a similar term."],
@@ -22,20 +14,8 @@ const AiSeoGeoConsultant = () => <ServicePage
   description="AI SEO and GEO consultant in Ahmedabad. See how businesses get found in Google AI Overviews, ChatGPT and Gemini, what helps, and which claims to ignore."
   intro={<><p>More people now ask ChatGPT, Gemini or Google's AI Overviews before they choose a business. I help you find out what these tools say about you, and improve the things they rely on.</p><p>I'm a <In to="/">digital marketing consultant in Ahmedabad</In> with 11+ years of experience in SEO and Google Ads. Today that work also includes AI SEO and GEO, which means generative engine optimization.</p></>}
   faqs={faqs}
-  video={video}
   guides={[["/blog/get-mentioned-chatgpt-ai-search", "How to get mentioned in ChatGPT and AI search"], ["/seo-ai-checklist", "Free SEO + AI checklist with 12 checks"], ["/blog/can-ai-content-rank-on-google", "Can AI content rank on Google?"], ["/blog/seo-strategy-2027", "Five SEO shifts that matter in 2027"], ["/blog/chatgpt-ads-india-spend-money", "ChatGPT Ads in India: should you spend?"]]}
 >
-  <section className="pb-16 md:pb-20"><div className="container-custom px-6"><div className="mx-auto grid max-w-5xl items-center gap-10 border-t border-border pt-14 md:grid-cols-[300px_minmax(0,1fr)] md:gap-16 md:pt-16">
-    <YouTubeVideo id={video.id} title={video.title} vertical />
-    <div>
-      <h2 className="text-3xl font-bold leading-tight text-foreground text-balance md:text-4xl">What Changed Between 2015 and 2026</h2>
-      <div className="mt-5 space-y-4 text-lg leading-relaxed text-muted-foreground">
-        <p>In 2015, SEO meant keywords, backlinks and page one of Google. Now your customers also ask ChatGPT or Google AI, and get only a few names back.</p>
-        <p>So there is a second question to ask, next to "are we on page one?": does AI mention your brand?</p>
-        <p>You can test it today. Open ChatGPT and ask for the best provider of your service in your city. If your name isn't there, the <In to="/seo-ai-checklist">free SEO and AI checklist</In> shows you what to check first.</p>
-      </div>
-    </div>
-  </div></div></section>
   <Section title="What You Hear and What Google Says" intro="AI search is new, so it attracts a lot of confident advice. Google's own guidance is much simpler." tint>
     <DataTable head={["Common claim", "What Google says"]} rows={[
       ["GEO has replaced SEO", <>Optimising for its AI features <Ext href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide">is still SEO</Ext>, because they use the same core ranking systems</>],
