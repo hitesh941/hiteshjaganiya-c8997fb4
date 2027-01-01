@@ -2,12 +2,25 @@ import globalHuesLogo from "@/assets/global-hues-logo.png";
 import yourstoryLogo from "@/assets/yourstory-logo.svg";
 
 const FeaturedCredentialsSection = () => {
-  const certifications = [
+  const badges = [
     {
-      name: "Google Ads Certified",
-      href: "https://verify.skillshop.withgoogle.com/",
-      label: "Google Skillshop",
+      name: "Microsoft Advertising Search Certification",
+      href: "https://www.credly.com/org/microsoft-advertising/badge/microsoft-advertising-search-certification",
+      note: "Issued by Microsoft Advertising",
+      image: "/microsoft-advertising-search-certification-badge.png",
+      alt: "Microsoft Advertising Search Certification badge",
+      size: [320, 320],
     },
+    {
+      name: "Google Ads Search Certification",
+      href: "https://verify.skillshop.withgoogle.com/",
+      note: "Issued by Google Skillshop",
+      image: "/google-ads-search-certified-badge.png",
+      alt: "Google Ads Search Certified badge",
+      size: [320, 320],
+    },
+  ];
+  const certifications = [
     {
       name: "Meta Blueprint Certified",
       href: "https://www.facebook.com/business/learn/certification",
@@ -51,35 +64,23 @@ const FeaturedCredentialsSection = () => {
             <p className="text-muted-foreground leading-relaxed mb-8 max-w-xl">
               Professional certifications across the digital marketing platforms and tools I use in my work.
             </p>
-            <a
-              href="https://www.credly.com/org/microsoft-advertising/badge/microsoft-advertising-search-certification"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group mb-5 flex flex-col sm:flex-row items-center sm:items-start gap-5 rounded-2xl border border-border bg-background p-5 md:p-6 hover:border-primary/30 hover:shadow-medium transition-all duration-300"
-              aria-label="Microsoft Advertising Search Certification on Credly"
-            >
-              <img
-                src="https://images.credly.com/images/b72420dc-38fc-4e8c-8b7d-61edf3f87258/image.png"
-                alt="Microsoft Advertising Search Certification badge"
-                width="128"
-                height="128"
-                loading="lazy"
-                className="w-28 h-28 object-contain shrink-0 group-hover:scale-105 transition-transform duration-300"
-              />
-              <div className="text-center sm:text-left">
-                <span className="block text-xs font-semibold text-primary uppercase tracking-wider mb-2">
-                  New Certification
-                </span>
-                <span className="block text-lg md:text-xl font-bold text-foreground group-hover:text-primary transition-colors">
-                  Microsoft Advertising Search Certification
-                </span>
-                <span className="block mt-2 text-sm text-muted-foreground">
-                  Issued by Microsoft Advertising · Verified through Credly
-                </span>
-              </div>
-            </a>
+            <div className="mb-4 grid gap-4 sm:grid-cols-2">
+              {badges.map((badge) => (
+                <a
+                  key={badge.name}
+                  href={badge.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex flex-col items-center rounded-2xl border border-border bg-background p-6 text-center hover:border-primary/30 hover:shadow-medium transition-all duration-300"
+                >
+                  <img src={badge.image} alt={badge.alt} width={badge.size[0]} height={badge.size[1]} loading="lazy" className="h-32 w-32 object-contain" />
+                  <span className="mt-5 block text-lg font-bold text-foreground group-hover:text-primary transition-colors">{badge.name}</span>
+                  <span className="mt-2 block text-sm text-muted-foreground">{badge.note}</span>
+                </a>
+              ))}
+            </div>
 
-            <div className="grid sm:grid-cols-2 gap-4">
+            <div className="grid sm:grid-cols-3 gap-4">
               {certifications.map((cert) => (
                 <a
                   key={cert.name}
