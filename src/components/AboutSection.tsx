@@ -42,7 +42,7 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p>
-                I'm Hitesh Jaganiya — a digital marketing consultant from Ahmedabad with 11+ years of experience in SEO, Google Ads and helping businesses turn online visibility into real enquiries and growth.
+                I'm Hitesh Jaganiya — a digital marketing consultant from Ahmedabad with 11+ years of experience in SEO, Google Ads and helping businesses turn online visibility into real enquiries and growth. Today my work also includes AI SEO and GEO (generative engine optimization), so businesses can be found in AI answers as well as on Google.
               </p>
               <p>
                 Over the years, I've worked with businesses at very different stages — from founders figuring out their first marketing strategy to established businesses looking to scale what already works.

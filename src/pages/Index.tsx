@@ -40,6 +40,8 @@ const homeSchema = {
       knowsAbout: [
         "Digital Marketing",
         "SEO",
+        "AI SEO",
+        "Generative Engine Optimization",
         "Google Ads",
         "Meta Ads",
         "Conversion Optimization",

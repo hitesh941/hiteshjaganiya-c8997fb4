@@ -35,9 +35,9 @@ const ServicesSection = () => {
     },
     {
       icon: Target,
-      title: "Answer Engine Optimization",
-      description: "Improve how your useful content is structured for answer engines, AI search and conversational queries.",
-      features: ["Answer-Focused Content", "Search Visibility", "Content Structure"],
+      title: "AI SEO & GEO",
+      description: "Help your business get found and mentioned in AI answers, from Google AI Overviews to ChatGPT and Gemini.",
+      features: ["AI Search Visibility", "Generative Engine Optimization (GEO)", "Answer Engine Optimization (AEO)"],
     },
   ];
 

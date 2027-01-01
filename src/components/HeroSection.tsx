@@ -33,7 +33,7 @@ const HeroSection = () => {
 
             {/* Sub-headline */}
             <p className="text-lg md:text-xl text-muted-foreground mb-8 opacity-0 animate-fade-up animation-delay-300">
-              I help businesses grow through SEO, Google Ads, content strategy and data-driven digital marketing — with a focus on qualified leads, customers and sustainable growth.
+              I help businesses grow through SEO, AI SEO (GEO), Google Ads, content strategy and data-driven digital marketing — with a focus on qualified leads, customers and sustainable growth.
             </p>
 
             {/* CTA Buttons */}

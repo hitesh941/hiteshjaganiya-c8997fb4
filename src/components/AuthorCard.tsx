@@ -19,9 +19,10 @@ const AuthorCard = () => {
           <h2 className="text-xl font-bold text-foreground mb-2">Hitesh Jaganiya</h2>
           <p className="text-muted-foreground mb-4">
             Digital Marketing Consultant based in Ahmedabad with 11 years of hands-on
-            experience in SEO, Google Ads and growth strategy. Google Ads and Google
-            Analytics certified, and works with HubSpot and SEMrush on the strategy and
-            reporting side.
+            experience in SEO, Google Ads and growth strategy. His work also covers AI SEO and
+            GEO (generative engine optimization), which help businesses get found in AI search.
+            Google Ads and Google Analytics certified, and uses tools such as HubSpot and
+            SEMrush for strategy and reporting.
           </p>
           <div className="flex flex-wrap items-center gap-4 text-sm">
             <Link to="/" className="font-semibold text-primary hover:underline">
