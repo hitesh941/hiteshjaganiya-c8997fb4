@@ -139,7 +139,7 @@ const HowLongDoesSeoTake = () => {
                   </section>
 
                   <figure className="my-10 overflow-hidden rounded-3xl border border-border bg-card shadow-sm">
-                    <img src="/how-long-does-seo-take.svg" alt="Google SEO timeline showing indicative times for new URLs, updated URLs, title changes and core update recovery" width="1200" height="630" loading="lazy" decoding="async" className="w-full h-auto" />
+                    <img src="/how-long-does-seo-take.jpg" alt="Google SEO timeline showing indicative times for new URLs, updated URLs, title changes and core update recovery" width="1200" height="630" loading="lazy" decoding="async" className="w-full h-auto" />
                     <figcaption className="px-5 py-3 text-sm text-muted-foreground">Indicative timelines discussed in Google's internal data presentation; these are not guarantees.</figcaption>
                   </figure>
 

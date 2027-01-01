@@ -28,6 +28,8 @@ const routes = [
   "/blog/seo-strategy-2027",
   "/blog/chatgpt-ads-india-spend-money",
   "/blog/google-ads-quality-score-explained",
+  "/blog/how-long-does-seo-take",
+  "/blog/local-seo-checklist-ahmedabad",
   "/blog/digital-marketing-for-ca-firms-ahmedabad",
   "/blog/track-whatsapp-enquiries-ga4",
   "/blog/how-to-increase-google-reviews",
@@ -240,6 +242,10 @@ const seoOverrides = {
     alt: "Why Is My Google Ads Cost Per Click So High? Eight causes and fixes for high CPC",
   },
 };
+
+const postsSource = await fs.readFile(path.join(root, "src/data/blogPosts.ts"), "utf8");
+const missingRoutes = [...postsSource.matchAll(/^\s+slug: "([^"]+)"/gm)].map((m) => `/blog/${m[1]}`).filter((route) => !routes.includes(route));
+if (missingRoutes.length) throw new Error(`Add these posts to the prerender routes: ${missingRoutes.join(", ")}`);
 
 await build({
   build: { ssr: "src/entry-server.tsx", outDir: serverDir, emptyOutDir: true },
