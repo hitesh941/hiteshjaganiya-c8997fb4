@@ -12,6 +12,7 @@ const HomeReelsSection = () => {
           {homeVideos.map((video) => (
             <li key={video.id} className="w-[240px] shrink-0 snap-center md:w-[270px]">
               <ReelPlayer id={video.id} title={video.title} playing={playingId === video.id} onPlay={() => setPlayingId(video.id)} />
+              <h3 className="mt-4 text-base font-semibold leading-snug text-foreground md:text-lg">{video.title}</h3>
             </li>
           ))}
         </ul>
