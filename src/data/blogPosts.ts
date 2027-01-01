@@ -22,7 +22,7 @@ export const blogPosts: BlogPostMeta[] = [
     excerpt: "One real project with its budget, timeline and results, plus a practical plan if you have ₹300 a day, ₹1,000 a day or no ad budget at all.",
     cover: "/seo-or-google-ads-first.jpg",
     coverAlt: "SEO or Google Ads first: Google Ads covers the early months while SEO grows",
-    datePublished: "2027-01-01",
+    datePublished: "2026-12-13",
     dateModified: "2027-01-01",
     readingTime: "12 min read",
     category: "SEO & Google Ads",
