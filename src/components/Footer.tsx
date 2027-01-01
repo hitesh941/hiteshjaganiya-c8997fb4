@@ -34,6 +34,13 @@ const Footer = () => {
             ))}
           </div>
 
+          {/* Site links */}
+          <nav aria-label="Footer" className="flex items-center gap-5 text-sm text-primary-foreground/70">
+            <a href="/about" className="hover:text-primary-foreground">About</a>
+            <a href="/blog" className="hover:text-primary-foreground">Blog</a>
+            <a href="/contact" className="hover:text-primary-foreground">Contact</a>
+          </nav>
+
           {/* Copyright */}
           <p className="text-sm text-primary-foreground/60">
             © {currentYear} Hitesh Jaganiya. All rights reserved.

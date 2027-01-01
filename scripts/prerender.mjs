@@ -10,6 +10,8 @@ const serverDir = path.join(root, "dist-server");
 const routes = [
   "/",
   "/blog",
+  "/about",
+  "/contact",
   "/thank-you",
   "/digital-card",
   "/seo-ai-checklist",

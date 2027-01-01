@@ -43,6 +43,8 @@ import WebsiteRedesignSeoChecklist from "./pages/blog/WebsiteRedesignSeoChecklis
 import KeywordResearchLocalBusinessFreeTools from "./pages/blog/KeywordResearchLocalBusinessFreeTools";
 import DailyWhatsappLeadReportN8n from "./pages/blog/DailyWhatsappLeadReportN8n";
 import SeoOrGoogleAdsFirst from "./pages/blog/SeoOrGoogleAdsFirst";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
 const SITE_URL = "https://www.hiteshjaganiya.com";
@@ -104,6 +106,8 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
           <Route path="/thank-you" element={<ThankYou />} />
           <Route path="/digital-card" element={<DigitalCard />} />
           <Route path="/seo-ai-checklist" element={<SeoAiChecklist />} />

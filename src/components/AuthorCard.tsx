@@ -25,7 +25,7 @@ const AuthorCard = () => {
             SEMrush for strategy and reporting.
           </p>
           <div className="flex flex-wrap items-center gap-4 text-sm">
-            <Link to="/" className="font-semibold text-primary hover:underline">
+            <Link to="/about" className="font-semibold text-primary hover:underline">
               About Hitesh
             </Link>
             <a
