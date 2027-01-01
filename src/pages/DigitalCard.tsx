@@ -2,10 +2,12 @@ import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import {
   ArrowUpRight,
+  BriefcaseBusiness,
   CalendarDays,
   Check,
   Copy,
   Download,
+  ExternalLink,
   Globe,
   Instagram,
   Linkedin,
@@ -31,10 +33,12 @@ const DigitalCard = () => {
       "VERSION:3.0",
       "FN:Hitesh Jaganiya",
       "N:Hitesh;Jaganiya;;;",
+      "ORG:Hitz Digital Marketing",
       "TITLE:Digital Marketing Consultant",
       "TEL;TYPE=CELL:+919998311492",
       "EMAIL;TYPE=INTERNET:hphitesh941@gmail.com",
       "URL:https://www.hiteshjaganiya.com/",
+      "URL;TYPE=WORK:https://www.hitzdigitalmarketing.com/",
       "ADR;TYPE=WORK:;;Ahmedabad;Gujarat;;India",
       "NOTE:Digital Marketing Consultant specializing in SEO, Google Ads and data-driven digital marketing.",
       "END:VCARD",
@@ -203,6 +207,21 @@ const DigitalCard = () => {
                   <span className="block truncate text-sm text-slate-500">hiteshjaganiya.com</span>
                 </span>
                 <ArrowUpRight className="h-4 w-4 text-slate-400" />
+              </a>
+              <a
+                href="https://www.hitzdigitalmarketing.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 border-b border-slate-100 px-4 py-4"
+              >
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <BriefcaseBusiness className="h-5 w-5" />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-semibold text-slate-900">Hitz Digital Marketing</span>
+                  <span className="block text-sm text-slate-500">Digital marketing services</span>
+                </span>
+                <ExternalLink className="h-4 w-4 text-slate-400" />
               </a>
               <a
                 href="https://www.linkedin.com/in/hiteshjaganiya/"

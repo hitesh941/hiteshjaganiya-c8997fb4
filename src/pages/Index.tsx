@@ -48,6 +48,17 @@ const homeSchema = {
         "Google Analytics",
         "Google Tag Manager",
       ],
+      worksFor: { "@id": `${SITE_URL}/#organization` },
+    },
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "Hitz Digital Marketing",
+      url: "https://www.hitzdigitalmarketing.com/",
+      description:
+        "Hitz Digital Marketing is the digital marketing business associated with Hitesh Jaganiya, providing SEO, Google Ads, social media marketing, local SEO, and web design services.",
+      founder: { "@id": `${SITE_URL}/#person` },
+      sameAs: ["https://www.hitzdigitalmarketing.com/"],
     },
     {
       "@type": "WebSite",

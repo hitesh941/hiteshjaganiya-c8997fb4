@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Linkedin, Mail } from "lucide-react";
+import { Linkedin, Globe, Mail } from "lucide-react";
 import authorPhoto from "@/assets/hitesh-new-profile.png";
 
 const AuthorCard = () => {
@@ -35,6 +35,14 @@ const AuthorCard = () => {
               className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
             >
               <Linkedin className="w-4 h-4" /> LinkedIn
+            </a>
+            <a
+              href="https://www.hitzdigitalmarketing.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground"
+            >
+              <Globe className="w-4 h-4" /> Hitz Digital Marketing
             </a>
             <a
               href="mailto:hphitesh941@gmail.com"
