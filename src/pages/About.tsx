@@ -54,7 +54,8 @@ const About = () => <div className="min-h-screen bg-background"><Helmet>
 
       <h2 className="mt-8 text-2xl font-bold text-foreground md:mt-0">Certifications and tools</h2>
       <div className="space-y-4 text-lg leading-relaxed text-muted-foreground">
-        <ul className="grid gap-x-8 gap-y-2 sm:grid-cols-2">{["Google Ads", "Google Analytics", "Meta Blueprint", "Microsoft Advertising Search", "HubSpot Inbound Marketing"].map((c) => <li key={c} className="flex items-center gap-3 text-foreground"><Award className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" />{c}</li>)}</ul>
+        <div className="grid max-w-lg grid-cols-2 gap-6">{[["/google-ads-search-certified-badge.png", "Google Ads Search"], ["/microsoft-advertising-search-certification-badge.png", "Microsoft Advertising Search"]].map(([src, name]) => <figure key={src}><img src={src} alt={`${name} certification badge`} width="320" height="320" className="h-28 w-28 object-contain md:h-36 md:w-36" /><figcaption className="mt-3 text-base font-semibold text-foreground">{name}</figcaption></figure>)}</div>
+        <ul className="grid gap-y-2">{["Google Analytics", "Meta Blueprint", "HubSpot Inbound Marketing"].map((c) => <li key={c} className="flex items-center gap-3 text-foreground"><Award className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" />{c}</li>)}</ul>
         <p>I use tools such as HubSpot and SEMrush for strategy and reporting.</p>
       </div>
 
